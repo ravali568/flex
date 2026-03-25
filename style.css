@@ -1,0 +1,28 @@
+.container {
+    display: flex;
+    align-items: center;
+
+    justify-content: space-between;
+
+    background-color: black;
+    color: white;
+    padding: 0 20px;
+
+    .child-1 {
+        display: flex;
+        gap: 20px;
+
+    }
+
+    .child-2 {
+        display: flex;
+        align-items: center;
+    }
+
+
+    .search-icon {
+        width: 20px;
+        height: 20px;
+        cursor: pointer;
+        filter: invert(100%);
+    }
